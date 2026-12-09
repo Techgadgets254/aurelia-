@@ -1,0 +1,6 @@
+{
+  "name": "Aurelia Kilimani Residences",
+  "description": "Completed luxury residential residences in Kilimani, Nairobi — 100 architectural apartments, duplexes, and penthouses available for immediate acquisition.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
